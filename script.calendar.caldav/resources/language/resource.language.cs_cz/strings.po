@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs_cz\n"
+
+msgctxt "#30000"
+msgid "Server"
+msgstr "Server"
+
+msgctxt "#30001"
+msgid "Calendar server address"
+msgstr "Adresa kalendářového serveru"
+
+msgctxt "#30002"
+msgid "CalDAV address of the user or of one calendar, for example https://radicale.example.com/john/"
+msgstr "CalDAV adresa uživatele nebo jednoho kalendáře, například https://radicale.example.com/jan/"
+
+msgctxt "#30003"
+msgid "User name"
+msgstr "Uživatelské jméno"
+
+msgctxt "#30004"
+msgid "Password"
+msgstr "Heslo"
+
+msgctxt "#30005"
+msgid "Hidden calendars"
+msgstr "Skryté kalendáře"
+
+msgctxt "#30010"
+msgid "Updating…"
+msgstr "Aktualizuji…"
+
+msgctxt "#30011"
+msgid "Updated"
+msgstr "Aktualizováno"
+
+msgctxt "#30012"
+msgid "Server unavailable"
+msgstr "Server není dostupný"
+
+msgctxt "#30013"
+msgid "Wrong user name or password"
+msgstr "Špatné jméno nebo heslo"
+
+msgctxt "#30014"
+msgid "No calendars at this address"
+msgstr "Na této adrese nejsou žádné kalendáře"
+
+msgctxt "#30015"
+msgid "Enter the address of the calendar server, the user name and the password in the settings."
+msgstr "V nastavení zadejte adresu kalendářového serveru, jméno a heslo."
+
+msgctxt "#30020"
+msgid "Today"
+msgstr "Dnes"
+
+msgctxt "#30021"
+msgid "Calendars"
+msgstr "Kalendáře"
+
+msgctxt "#30022"
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgctxt "#30023"
+msgid "Settings"
+msgstr "Nastavení"
+
+msgctxt "#30030"
+msgid "OK  events      Hold OK  menu      Page up/down  month"
+msgstr "OK  události      Podržet OK  nabídka      Page up/down  měsíc"
+
+msgctxt "#30031"
+msgid "OK  detail      Back  month"
+msgstr "OK  detail      Zpět  měsíc"
+
+msgctxt "#30024"
+msgid "Add to the home menu"
+msgstr "Přidat do hlavního menu"
+
+msgctxt "#30025"
+msgid "Remove from the home menu"
+msgstr "Odebrat z hlavního menu"
+
+msgctxt "#30026"
+msgid "Calendar"
+msgstr "Kalendář"
+
+msgctxt "#30027"
+msgid "The home menu could not be changed. Details are in the Kodi log."
+msgstr "Hlavní menu se nepodařilo upravit. Podrobnosti jsou v logu Kodi."

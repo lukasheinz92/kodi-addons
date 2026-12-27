@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_gb\n"
+
+msgctxt "#30000"
+msgid "Server"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Calendar server address"
+msgstr ""
+
+msgctxt "#30002"
+msgid "CalDAV address of the user or of one calendar, for example https://radicale.example.com/john/"
+msgstr ""
+
+msgctxt "#30003"
+msgid "User name"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Password"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Hidden calendars"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Updating…"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Updated"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Server unavailable"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Wrong user name or password"
+msgstr ""
+
+msgctxt "#30014"
+msgid "No calendars at this address"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Enter the address of the calendar server, the user name and the password in the settings."
+msgstr ""
+
+msgctxt "#30020"
+msgid "Today"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Calendars"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Refresh"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#30030"
+msgid "OK  events      Hold OK  menu      Page up/down  month"
+msgstr ""
+
+msgctxt "#30031"
+msgid "OK  detail      Back  month"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Add to the home menu"
+msgstr ""
+
+msgctxt "#30025"
+msgid "Remove from the home menu"
+msgstr ""
+
+msgctxt "#30026"
+msgid "Calendar"
+msgstr ""
+
+msgctxt "#30027"
+msgid "The home menu could not be changed. Details are in the Kodi log."
+msgstr ""

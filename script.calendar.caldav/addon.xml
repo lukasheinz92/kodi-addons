@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.calendar.caldav" name="Calendar" version="1.1.0" provider-name="lukasheinz92">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.dateutil" version="2.8.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.python.pluginsource" library="plugin.py">
+    <provides/>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Read-only calendar from a CalDAV server</summary>
+    <summary lang="cs_CZ">Kalendář z CalDAV serveru (jen pro čtení)</summary>
+    <description lang="en_GB">Month view with an agenda, showing the calendars of a CalDAV server such as Radicale. Never writes to the server. Works offline with the last downloaded data. Nothing runs in the background.</description>
+    <description lang="cs_CZ">Měsíční přehled s agendou z kalendářů na CalDAV serveru, například Radicale. Na server nikdy nezapisuje. Bez připojení ukáže naposledy stažená data. Na pozadí nic neběží.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/lukasheinz92/kodi-addons</source>
+    <website>https://github.com/lukasheinz92/kodi-addons/tree/main/script.calendar.caldav</website>
+    <news>1.1.0 - colours, fonts and background of the skin; calendar panel on the home screen of Estuary MOD V2
+1.0.0 - initial release</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>

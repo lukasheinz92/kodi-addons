@@ -7,6 +7,7 @@ Kodi add-ons by lukasheinz92, published as a Kodi repository on GitHub Pages:
 |---|---|
 | [`service.guide.autonow`](service.guide.autonow) – Guide Auto-Now | Re-opens the TV guide on the current time after it was left open and idle (e.g. TV switched off overnight). Only when nothing is playing. Idle time configurable, 1–1440 minutes (default 10). |
 | [`weather.skyseer`](weather.skyseer) – sky-seer | Weather provider for a self-hosted sky-seer server: current conditions, 24 hours, 8 days, all locations of the server. No background service, no images. |
+| [`script.calendar.caldav`](script.calendar.caldav) – Calendar | Read-only month view with an agenda for the calendars of a CalDAV server (Radicale and others). Works offline with the last data, nothing runs in the background. |
 
 ## Install (Kodi 19+)
 
@@ -36,6 +37,19 @@ Settings: *Enabled*, *Refresh after idle time (minutes)* (1–1440, default 10),
 Set *Server address* in the add-on settings, then choose the add-on in **Settings → Services → Weather**. Locations
 come from the server (its first one is the default); switch between them on Kodi's weather screen. Kodi refreshes the
 data every 30 minutes. When the server is unreachable, the last forecast stays on the screen.
+
+## Calendar
+
+Set the *Calendar server address* (the CalDAV address of the user, e.g. `https://radicale.example.com/john/`, or of one
+calendar), *User name* and *Password* in the add-on settings; use an account that may only read. The password and the
+downloaded events are stored unencrypted in the add-on's data folder. Then start it from **Add-ons → Program add-ons**.
+
+- Arrows move the day, page up/down (or channel up/down) the month, OK goes to the agenda and then to the event detail.
+- Hold OK (context menu): today, choose calendars, refresh, settings and, with the Estuary MOD V2 skin, *Add to the home menu*:
+  the calendar then shows on the right side of the home screen while its menu item is selected. After a skin update open the
+  calendar once to restore it.
+- Repeating events with exceptions, whole-day and multi-day events and time zones are supported. A title starting with a
+  coloured circle (🟡 🔵 🟤 ⚫ …) gives the event that colour; other emoji are left out, Kodi's fonts do not have them.
 
 ## Development
 
