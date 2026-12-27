@@ -15,3 +15,11 @@ workflow to GitHub Pages (`https://lukasheinz92.github.io/kodi-addons/`, Pages s
   request, nothing in the log even at trace level) → "Could not connect to repository" / `CRepository: failed read
   '…addons.xml.md5'`, while `curl` on the Pi and Kodi via `http://` (301 → https) worked. `systemctl restart kodi`
   fixed it. Quick check from Kodi's VFS: a `RunScript` with `xbmcvfs.File(url).readBytes()`.
+- `weather.skyseer` (2026-12-27): weather provider reading the sky-seer API; the server address is a setting (public repo,
+  don't hardcode it). Gotchas: `datetime.strptime` raises "'NoneType' object is not callable" from the second run in the
+  same Kodi (sub-interpreters) → parse by hand; Kodi core itself rewrites `Current.Humidity` (adds `%`) and
+  `Current.Wind` + `Current.WindDirection` ("From NW at 8 km/h"), so send bare numbers; `Weather.Location` comes from
+  `Current.Location`. Force a refresh: set `weather.addon` to "" and back through JSON-RPC in a `RunScript`, then
+  read a `Weather.*` label (`Weather.Refresh` is ignored outside the weather window).
+- Install without the GUI or a restart: copy the folder to `/storage/.kodi/addons/`, then a `RunScript` calling the
+  builtin `UpdateLocalAddons` and JSON-RPC `Addons.SetAddonEnabled`.

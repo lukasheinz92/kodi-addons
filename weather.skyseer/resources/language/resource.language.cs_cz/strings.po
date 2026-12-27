@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs_cz\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr "Obecné"
+
+msgctxt "#30001"
+msgid "Server address"
+msgstr "Adresa serveru"
+
+msgctxt "#30002"
+msgid "For example https://sky-seer.example.com. Locations are managed on the server's Settings page."
+msgstr "Například https://sky-seer.example.com. Místa se spravují na serveru na stránce Settings."
+
+msgctxt "#30003"
+msgid "Set the server address in the add-on settings"
+msgstr "Zadejte adresu serveru v nastavení doplňku"
