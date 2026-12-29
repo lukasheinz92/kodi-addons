@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="weather.skyseer" name="sky-seer" version="1.0.0" provider-name="lukasheinz92">
+<addon id="weather.skyseer" name="Sky Seer" version="1.0.1" provider-name="lukasheinz92">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
   <extension point="xbmc.python.weather" library="default.py"/>
   <extension point="xbmc.addon.metadata">
-    <summary lang="en_GB">Weather from your own sky-seer server</summary>
-    <summary lang="cs_CZ">Počasí z vlastního serveru sky-seer</summary>
-    <description lang="en_GB">Shows current conditions, the hourly and the daily forecast from a self-hosted sky-seer server. Locations are managed on the server. Set the server address in the add-on settings.</description>
-    <description lang="cs_CZ">Zobrazuje aktuální počasí a hodinovou i denní předpověď z vlastního serveru sky-seer. Místa se spravují na serveru. Adresu serveru zadejte v nastavení doplňku.</description>
+    <summary lang="en_GB">Weather from your own Sky Seer server</summary>
+    <summary lang="cs_CZ">Počasí z vlastního serveru Sky Seer</summary>
+    <description lang="en_GB">Shows current conditions, the hourly and the daily forecast from a self-hosted Sky Seer server. Locations are managed on the server. Set the server address in the add-on settings.</description>
+    <description lang="cs_CZ">Zobrazuje aktuální počasí a hodinovou i denní předpověď z vlastního serveru Sky Seer. Místa se spravují na serveru. Adresu serveru zadejte v nastavení doplňku.</description>
     <platform>all</platform>
     <license>MIT</license>
     <source>https://github.com/lukasheinz92/kodi-addons</source>
     <website>https://github.com/lukasheinz92/kodi-addons/tree/main/weather.skyseer</website>
-    <news>1.0.0 - initial release</news>
+    <news>1.0.1 - renamed to Sky Seer</news>
     <assets>
       <icon>resources/icon.png</icon>
     </assets>

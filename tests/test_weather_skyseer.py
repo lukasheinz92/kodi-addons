@@ -61,7 +61,7 @@ class Properties(unittest.TestCase):
     def test_values(self):
         p = logic.properties(LOCATIONS, forecast(), "cs")
         expected = {
-            "Locations": "2", "Location2": "Beta", "Location": "Alfa", "Current.Location": "Alfa", "WeatherProvider": "sky-seer",
+            "Locations": "2", "Location2": "Beta", "Location": "Alfa", "Current.Location": "Alfa", "WeatherProvider": "Sky Seer",
             "Current.Temperature": "0", "Current.FeelsLike": "-4", "Current.Wind": "8", "Current.WindDirection": "SZ", "Current.Humidity": "88",
             "Current.OutlookIcon": "31.png", "Current.Precipitation": "13%", "Current.Pressure": "",
             "Today.Sunrise": "6:49", "Today.Sunset": "", "Updated": "27. 12. 15:59",
@@ -78,7 +78,7 @@ class Properties(unittest.TestCase):
         self.assertEqual(p["Current.Condition"], "Unknown")
         self.assertEqual(p["Current.OutlookIcon"], "na.png")
         self.assertEqual(p["Hourly.IsFetched"], "")
-        self.assertEqual(p["WeatherProvider"], "sky-seer (old data)")
+        self.assertEqual(p["WeatherProvider"], "Sky Seer (old data)")
 
 
 if __name__ == "__main__":

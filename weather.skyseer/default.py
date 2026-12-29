@@ -1,4 +1,4 @@
-"""sky-seer weather add-on. Kodi runs it with the location number (1..n) at start, every 30 minutes and
+"""Sky Seer weather add-on. Kodi runs it with the location number (1..n) at start, every 30 minutes and
 when the location is changed. It is a short script, there is no background service."""
 import json
 import sys
@@ -40,7 +40,7 @@ def main(argv):
     server = logic.server_url(addon.getSetting("server"))
     if not server:
         log("no server address in the settings", xbmc.LOGWARNING)
-        xbmcgui.Dialog().notification("sky-seer", addon.getLocalizedString(30003), xbmcgui.NOTIFICATION_WARNING)
+        xbmcgui.Dialog().notification("Sky Seer", addon.getLocalizedString(30003), xbmcgui.NOTIFICATION_WARNING)
         return
 
     lang = "cs" if xbmc.getLanguage(xbmc.ISO_639_1) == "cs" else "en"

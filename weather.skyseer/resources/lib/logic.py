@@ -1,4 +1,4 @@
-"""sky-seer JSON -> properties of Kodi's weather window. No Kodi imports, so it can be unit-tested."""
+"""Sky Seer JSON -> properties of Kodi's weather window. No Kodi imports, so it can be unit-tested."""
 import re
 from datetime import date, datetime, timezone
 
@@ -138,7 +138,7 @@ def properties(locations, forecast, lang, temp_unit="°C", speed_unit="km/h"):
     updated = local_time(forecast["updated_at"], tz) if forecast.get("updated_at") else None
     p.update({
         "Location": forecast["location"]["name"],
-        "WeatherProvider": "sky-seer" + (" (%s)" % texts["stale"] if forecast.get("stale") else ""),
+        "WeatherProvider": "Sky Seer" + (" (%s)" % texts["stale"] if forecast.get("stale") else ""),
         "WeatherProviderLogo": "",
         "Updated": "%s %d:%02d" % (day_month(updated), updated.hour, updated.minute) if updated else "",
         "Current.Location": forecast["location"]["name"],  # Weather.Location on the home screen
