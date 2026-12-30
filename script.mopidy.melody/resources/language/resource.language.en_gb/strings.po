@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "Server"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Mopidy address"
+msgstr ""
+
+msgctxt "#30002"
+msgid "For example http://mopidy:6680. The server needs the Mopidy-Melody extension."
+msgstr ""
