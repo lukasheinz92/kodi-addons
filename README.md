@@ -8,6 +8,8 @@ Kodi add-ons by lukasheinz92, published as a Kodi repository on GitHub Pages:
 | [`service.guide.autonow`](service.guide.autonow) – Guide Auto-Now | Re-opens the TV guide on the current time after it was left open and idle (e.g. TV switched off overnight). Only when nothing is playing. Idle time configurable, 1–1440 minutes (default 10). |
 | [`weather.skyseer`](weather.skyseer) – Sky Seer | Weather provider for a self-hosted Sky Seer server: current conditions, 24 hours, 8 days, all locations of the server. No background service, no images. |
 | [`script.calendar.caldav`](script.calendar.caldav) – Calendar | Read-only month view with an agenda for the calendars of a CalDAV server (Radicale and others). Works offline with the last data, nothing runs in the background. |
+| [`script.homeassistant.dashboards`](script.homeassistant.dashboards) – Home Assistant Dashboards | One read-only page from the chosen Lovelace dashboards in the colours and font of the skin, optionally in the main menu of Estuary MOD V2. Knows the author's custom cards (`topeni-card.js`, sky-seer), `tile` and `heading`. Czech texts. Data are loaded only while the page is visible. |
+| [`script.mopidy.melody`](script.mopidy.melody) – Melody | Remote control for a Mopidy server with [Mopidy-Melody](https://github.com/lukasheinz92/mopidy-melody): player, queue, library, search, Snapcast rooms; optionally a small player in the main menu of Estuary MOD V2. The server plays the music, not Kodi. Czech texts. Connected only while the player is visible. |
 
 ## Install (Kodi 19+)
 
