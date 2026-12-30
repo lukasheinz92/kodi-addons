@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs_CZ\n"
+
+msgctxt "#30000"
+msgid "Home Assistant"
+msgstr "Home Assistant"
+
+msgctxt "#30001"
+msgid "Server address"
+msgstr "Adresa serveru"
+
+msgctxt "#30002"
+msgid "For example https://ha.example.com or http://192.168.1.10:8123"
+msgstr "Například https://ha.example.com nebo http://192.168.1.10:8123"
+
+msgctxt "#30003"
+msgid "Access token"
+msgstr "Přístupový token"
+
+msgctxt "#30004"
+msgid "Long-lived access token from your Home Assistant profile (Security tab). Best from a separate user without administrator rights; Kodi stores it unencrypted."
+msgstr "Dlouhodobý přístupový token z profilu v Home Assistantu (záložka Zabezpečení). Nejlépe od samostatného uživatele bez práv správce; Kodi ho ukládá nešifrovaně."
+
+msgctxt "#30005"
+msgid "Dashboards"
+msgstr "Dashboardy"
+
+msgctxt "#30006"
+msgid "Addresses of the dashboards separated by commas, e.g. dashboard-home,dashboard-heating. Leave empty to choose from a list."
+msgstr "Adresy dashboardů oddělené čárkou, např. dashboard-home,dashboard-heating. Prázdné = výběr ze seznamu."

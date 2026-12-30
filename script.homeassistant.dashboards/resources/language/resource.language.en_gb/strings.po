@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "Home Assistant"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Server address"
+msgstr ""
+
+msgctxt "#30002"
+msgid "For example https://ha.example.com or http://192.168.1.10:8123"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Access token"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Long-lived access token from your Home Assistant profile (Security tab). Best from a separate user without administrator rights; Kodi stores it unencrypted."
+msgstr ""
+
+msgctxt "#30005"
+msgid "Dashboards"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Addresses of the dashboards separated by commas, e.g. dashboard-home,dashboard-heating. Leave empty to choose from a list."
+msgstr ""

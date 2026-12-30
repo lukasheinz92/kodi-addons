@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.homeassistant.dashboards" name="Home Assistant Dashboards" version="0.2.0" provider-name="lukasheinz92">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.pil" version="5.1.0"/>
+    <import addon="script.module.websocket" version="1.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Your own Home Assistant dashboards, drawn natively</summary>
+    <summary lang="cs_CZ">Vlastní dashboardy Home Assistantu přímo v Kodi</summary>
+    <description lang="en_GB">Draws one page with everything from the chosen Lovelace dashboards, in the colours and the font of the skin. In Estuary MOD V2 it can be added to the main menu: the page is shown next to the selected item. Only for looking, nothing can be controlled. Supports the author's custom cards (topeni-card.js, sky-seer), headings and tiles. Texts are in Czech. Data are loaded only while the page is visible.</description>
+    <description lang="cs_CZ">Na jedné stránce ukáže vše z vybraných dashboardů, v barvách a písmu skinu. Ve skinu Estuary MOD V2 jde přidat do hlavního menu: stránka se ukáže vedle vybrané položky. Slouží jen k prohlížení, nic nejde ovládat. Umí vlastní karty autora (topeni-card.js, sky-seer), nadpisy a dlaždice. Údaje se načítají, jen když je stránka vidět.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/lukasheinz92/kodi-addons</source>
+    <website>https://github.com/lukasheinz92/kodi-addons/tree/main/script.homeassistant.dashboards</website>
+    <news>0.2.0 - one read-only page from several dashboards; colours and font of the skin; panel in the main menu of Estuary MOD V2
+0.1.0 - first version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
