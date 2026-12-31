@@ -5,6 +5,8 @@ Monorepo of Kodi add-ons + the Kodi repository add-on `repository.lukasheinz92`,
 workflow to GitHub Pages (`https://lukasheinz92.github.io/kodi-addons/`, Pages source = GitHub Actions).
 
 - Each top-level folder with an `addon.xml` is an add-on; folder name must equal the add-on id (build enforces it).
+- Docs: root `README.md` = overview + everything shared (installation, home panels, updating, development); each add-on has its own
+  `README.md` (functions, requirements, configuration, controls, troubleshooting). Update it together with the code.
 - To release a change: bump `version` in that add-on's `addon.xml` (and `<news>`), push to `main`. Kodi updates
   only on a higher version.
 - Test: `python -m unittest discover -s tests`; build locally: `python tools/build.py <outdir>`.
